@@ -1,0 +1,7 @@
+{
+  "name": "MovieMind AI",
+  "description": "Netflix-inspired AI-powered movie recommendation platform with face authentication, voice search, conversational AI assistant, and analytics.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
